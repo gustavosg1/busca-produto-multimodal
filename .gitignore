@@ -1,0 +1,23 @@
+# Credenciais e configuracoes locais
+.env*
+!.env.example
+.streamlit/secrets.toml
+
+# Ambientes e caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.modelos/
+.gradio/
+
+# Dados privados e artefatos gerados
+logs/
+dados/privados/
+dados/indice/
+dados/saidas/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
