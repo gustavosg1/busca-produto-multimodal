@@ -13,7 +13,7 @@ Protótipo do trabalho final da disciplina, desenvolvido a partir das Tarefas 1 
 1. Foto de um produto de referência, enviada ou capturada pela interface.
 2. Descrição em texto do que a pessoa procura, incluindo necessidades ou restrições, como orçamento, material ou uso pretendido.
 
-**Processamento:** um modelo multimodal interpreta a foto e o texto e gera uma consulta de busca estruturada, com categoria provável, atributos visuais e restrições informadas pelo usuário. A consulta é validada antes de pesquisar a base de produtos. A interface mostra o que foi entendido para que a pessoa possa conferir a busca.
+**Processamento:** um modelo multimodal interpreta a foto e o texto e gera uma consulta de busca estruturada, com categoria provável, atributos visuais e restrições informadas pelo usuário. Os termos textuais da consulta são traduzidos para espanhol antes da pesquisa, pois o catálogo está no idioma original. A consulta é validada antes de pesquisar a base de produtos. A interface mostra o que foi entendido para que a pessoa possa conferir a busca.
 
 **Resultado esperado:** produtos encontrados na base de dados, com foto, características e uma explicação breve de como correspondem à foto e ao texto. Se não houver resultados compatíveis, a interface informa isso sem inventar produtos.
 
@@ -32,6 +32,8 @@ python scripts/criar_catalogo_sqlite.py
 O banco contém nome, descrição, marca, categorias, URL da imagem principal, preço inicial agregado e estoque total agregado. Tamanho, cor e demais dados de variantes não são armazenados. A view `produtos_busca` inclui somente produtos ativos com preço disponível, para que os resultados exibíveis tenham preço. O valor é um preço **a partir de**, calculado como o menor `price1` das variantes do produto no snapshot; o preço de uma opção específica pode ser diferente.
 
 O snapshot foi obtido em 15/12/2026. A base contém 1.518 produtos principais; 1.465 estão ativos e têm preço para busca. As imagens são referenciadas por URL e exigem acesso à internet para serem mostradas.
+
+Os nomes e as descrições permanecem no idioma original do fornecedor (espanhol). A tradução será aplicada somente aos termos usados na busca, durante a execução da aplicação; o catálogo não precisa ser traduzido nem de uma chave da API NBN para funcionar localmente.
 
 O código, as dependências fixadas e as instruções para executar a aplicação serão adicionados nas próximas etapas. Esta estrutura ainda não é uma aplicação executável.
 
