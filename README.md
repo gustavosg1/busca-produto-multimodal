@@ -35,13 +35,31 @@ O snapshot foi obtido em 15/12/2026. A base contém 1.518 produtos principais; 1
 
 Os nomes e as descrições permanecem no idioma original do fornecedor (espanhol). A tradução será aplicada somente aos termos usados na busca, durante a execução da aplicação; o catálogo não precisa ser traduzido nem de uma chave da API NBN para funcionar localmente.
 
-O código, as dependências fixadas e as instruções para executar a aplicação serão adicionados nas próximas etapas. Esta estrutura ainda não é uma aplicação executável.
+## Executar o protótipo
+
+Requer Python 3.10 ou superior, acesso à internet para a chamada ao Qwen e uma chave Groq própria. Na raiz do projeto, no PowerShell:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+Crie um arquivo `.env` na raiz do projeto com `GROQ_API_KEY=sua_chave`. Esse arquivo é ignorado pelo Git. Inicie a interface:
+
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run app/main.py
+```
+
+A interface exige uma foto e um texto. `src/modelo.py` envia ambos ao Qwen pela API Groq e recebe uma consulta estruturada com a tradução do pedido e termos de busca em espanhol. `src/busca.py` pesquisa a view `produtos_busca` no SQLite, filtra o preço quando há um orçamento em euros e ordena os resultados por correspondência de termos. A busca é local; o modelo não executa SQL nem inventa produtos.
+
+Para testar cada etapa separadamente, abra [`notebook/busca_multimodal.ipynb`](notebook/busca_multimodal.ipynb). Use o ambiente `.venv` como kernel. O notebook inclui uma foto de exemplo referenciada por URL; você pode substituí-la por um arquivo local.
 
 ## Pastas
 
 - `app/`: interface interativa.
 - `src/`: lógica de processamento, integração com modelos e validação.
 - `prompts/`: prompts versionados.
+- `notebook/`: teste passo a passo da análise multimodal e da busca.
 - `dados/catalogo/`: snapshot JSON e base SQLite de produtos usada nas buscas.
 - `dados/exemplos/`: amostras públicas ou sintéticas para demonstração.
 - `dados/privados/`: entradas locais não versionadas.

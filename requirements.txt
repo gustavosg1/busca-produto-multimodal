@@ -1,1 +1,5 @@
-# Dependências e versões serão definidas com a implementação.
+ipykernel==6.31.0
+langchain-groq==1.1.3
+pydantic>=2.7,<3
+python-dotenv==1.2.4
+streamlit==1.65.0
