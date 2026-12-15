@@ -2,8 +2,6 @@
 
 | Data | Ferramenta | Pedido | Contribuição | Correções ou sugestões recusadas |
 | --- | --- | --- | --- | --- |
-| 15/12/2026 | Codex | Ler o enunciado e organizar a estrutura inicial a partir das Tarefas 1 a 4 | Criação das pastas e dos arquivos básicos do projeto | Nenhuma nesta etapa |
-| 15/12/2026 | Codex | Definir o tema com foto e texto como entradas obrigatórias | Proposta de recomendador de cadeiras de escritório e registro do escopo no README | Descartada a proposta inicial de leitura de recibos após a preferência do aluno por foto de referência e descrição textual |
 | 15/12/2026 | Codex | Corrigir o escopo do projeto | Definição de busca multimodal para produtos de diferentes categorias: foto e texto geram uma consulta estruturada para a base de dados | Rejeitado o recorte exclusivo de cadeiras, conforme correção do aluno |
-| 15/12/2026 | Codex | Criar o repositório Git local | Inicialização da branch `main` e conferência dos arquivos ignorados | Nenhuma nesta etapa |
-| 15/12/2026 | Codex | Preparar o primeiro push ao GitHub | Revisão dos arquivos e preparação do primeiro commit local | Nenhuma nesta etapa |
+| 15/12/2026 | Codex | Criar o catálogo SQLite local a partir da API NBN | Compactação dos produtos principais, agregação de preço e estoque, script de reconstrução e validação de 1.518 registros | Variantes, tamanhos e cores foram excluídos conforme orientação do aluno |
+| 16/12/2026 | Codex | Publicar o catálogo SQLite e garantir preços nos resultados | Preparação do snapshot compacto e do SQLite para o GitHub; view de busca limitada a produtos ativos com preço | Os 17 produtos ativos sem preço foram excluídos da view de busca, permanecendo na tabela principal |
