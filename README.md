@@ -56,7 +56,7 @@ Para testar cada etapa separadamente, abra [`notebook/busca_multimodal.ipynb`](n
 
 ## Pastas
 
-- `app/`: interface interativa.
+- `app/`: `main.py` inicia o Streamlit; `formulario.py` recebe foto e texto; `resultados.py` exibe a consulta e os produtos.
 - `src/`: lógica de processamento, integração com modelos e validação.
 - `prompts/`: prompts versionados.
 - `notebook/`: teste passo a passo da análise multimodal e da busca.
