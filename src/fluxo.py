@@ -1,15 +1,19 @@
-"""Orquestra a análise multimodal e a pesquisa no catálogo."""
+"""Orquestra a análise multimodal e a busca semântica no catálogo."""
 
 from __future__ import annotations
 
-from pathlib import Path
-
-from .busca import buscar_produtos
-from .modelo import analisar_pedido
+from .busca_semantica import buscar_produtos_semanticos
+from .modelo import analisar_pedido_multimodal, carregar_modelo
 
 
-def executar_busca(texto: str, imagem: bytes | str | Path, limite: int = 8) -> dict:
-    """Executa Qwen primeiro e consulta o SQLite com termos em espanhol."""
-    consulta = analisar_pedido(texto, imagem)
-    produtos = buscar_produtos(consulta, limite=limite)
+def executar_busca(texto: str, imagem: bytes, preco_maximo_eur: float, limite: int = 5) -> dict:
+    """Combina as três entradas e retorna os produtos mais próximos."""
+    modelo = carregar_modelo()
+    consulta = analisar_pedido_multimodal(texto, imagem, preco_maximo_eur, modelo=modelo)
+    produtos = buscar_produtos_semanticos(
+        consulta.descricao_busca_pt,
+        consulta.tipo_produto_es,
+        preco_maximo_eur,
+        limite=limite,
+    )
     return {"consulta": consulta.model_dump(), "produtos": produtos}

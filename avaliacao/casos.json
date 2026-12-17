@@ -1,0 +1,82 @@
+[
+  {
+    "id": "01",
+    "titulo": "Jaqueta mais leve",
+    "foto": "dados/exemplos/Jaqueta1.png",
+    "descricao": "Quero uma jaqueta nesse estilo, porém não tão pesada quanto essa, quero dizer, para temperaturas menores.",
+    "preco_maximo_eur": 80.0,
+    "esperado": "Pelo menos uma jaqueta com indicação de ser leve ou adequada para meia-estação, mantendo o estilo da foto quando possível."
+  },
+  {
+    "id": "02",
+    "titulo": "Bolsa para feira de livros",
+    "foto": "dados/exemplos/Bolsa1.jpg",
+    "descricao": "Quero levar dois livros e um caderno para uma feira. Prefiro uma bolsa reutilizável que eu possa pendurar no ombro enquanto folheio os livros nas bancas.",
+    "preco_maximo_eur": 3.40,
+    "esperado": "Pelo menos uma bolsa reutilizável com alças que permitem carregá-la no ombro."
+  },
+  {
+    "id": "03",
+    "titulo": "Bolsa para um dia na praia",
+    "foto": "dados/exemplos/Bolsa2.jpg",
+    "descricao": "Quero levar uma toalha e uma muda de roupa para a praia. Procuro uma bolsa espaçosa que deixe tudo à mão quando eu estiver na areia.",
+    "preco_maximo_eur": 12.75,
+    "esperado": "Pelo menos uma bolsa indicada para praia, com espaço para toalha e roupa."
+  },
+  {
+    "id": "04",
+    "titulo": "Boné para assistir a uma regata",
+    "foto": "dados/exemplos/Bone1.png",
+    "descricao": "Vou assistir a uma regata da margem e passar várias horas no sol. Quero um boné com ajuste firme para os momentos de vento.",
+    "preco_maximo_eur": 6.35,
+    "esperado": "Pelo menos um boné com aba e fecho ajustável."
+  },
+  {
+    "id": "05",
+    "titulo": "Calça para dança e metrô",
+    "foto": "dados/exemplos/Calça1.png",
+    "descricao": "Quero uma calça confortável para me alongar antes da aula de dança e voltar de metrô. Preciso de um cós que fique firme e de um bolso para guardar a chave.",
+    "preco_maximo_eur": 19.90,
+    "esperado": "Pelo menos uma calça esportiva ou jogger com cós elástico ou ajustável e bolso."
+  },
+  {
+    "id": "06",
+    "titulo": "Mala para uma viagem de trem",
+    "foto": "dados/exemplos/Mala1.jpg",
+    "descricao": "Vou viajar de trem por dois dias. Quero uma mala fácil de puxar pelo corredor e com um bolso externo para pegar o bilhete e o carregador sem abrir o compartimento das roupas.",
+    "preco_maximo_eur": 49.40,
+    "esperado": "Pelo menos uma mala ou bolsa de viagem com rodas e bolso externo."
+  },
+  {
+    "id": "07",
+    "titulo": "Mochila para levar notebook ao coworking",
+    "foto": "dados/exemplos/Mochila1.jpg",
+    "descricao": "No trajeto até o coworking, quero uma mochila compacta que proteja o notebook num compartimento acolchoado e deixe o cartão do metrô à mão.",
+    "preco_maximo_eur": 22.60,
+    "esperado": "Pelo menos uma mochila com compartimento acolchoado para notebook e bolso externo de fácil acesso."
+  },
+  {
+    "id": "08",
+    "titulo": "Mochila para caminhada",
+    "foto": "dados/exemplos/Mochila2.jpg",
+    "descricao": "Vou fazer uma caminhada de um dia e levar uma garrafa e um casaco dobrado. Quero alças confortáveis e um jeito de pegar a garrafa sem abrir o compartimento principal.",
+    "preco_maximo_eur": 31.20,
+    "esperado": "Pelo menos uma mochila com alças acolchoadas ou anatômicas e bolso externo adequado para uma garrafa."
+  },
+  {
+    "id": "09",
+    "titulo": "Polo para a equipe de um café",
+    "foto": "dados/exemplos/Polo1.png",
+    "descricao": "Preciso de uma polo para a equipe de um café num evento ao ar livre. Prefiro manga curta e um tecido que respire ou seque rápido entre os turnos.",
+    "preco_maximo_eur": 10.50,
+    "esperado": "Pelo menos uma polo de manga curta com indicação de tecido respirável, funcional para esporte ou de secagem rápida."
+  },
+  {
+    "id": "10",
+    "titulo": "Touca para festival de inverno",
+    "foto": "dados/exemplos/Touca1.png",
+    "descricao": "Para um festival de inverno, quero uma touca de tricô que cubra as orelhas quando venta.",
+    "preco_maximo_eur": 7.50,
+    "esperado": "Pelo menos uma touca de tricô para o frio, de preferência com pompom e barra dobrada como na foto."
+  }
+]

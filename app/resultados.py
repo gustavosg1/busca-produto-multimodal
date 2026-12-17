@@ -6,35 +6,39 @@ import streamlit as st
 
 
 def mostrar_resultados(resultado: dict) -> None:
-    """Mostra a consulta traduzida e os produtos reais do catálogo."""
+    """Mostra a descrição combinada e até cinco produtos do catálogo."""
     consulta = resultado["consulta"]
-    st.subheader("Consulta em espanhol")
-    st.write(consulta["texto_usuario_es"])
+    st.subheader("Descrição usada na busca")
+    st.write(consulta["descricao_busca_pt"])
+    st.markdown("**Descrição da foto**")
+    st.write(consulta["detalhe_foto_pt"])
     st.caption(
-        f"Produto: {consulta['tipo_produto_es']} · "
-        f"Termos: {', '.join(consulta['termos_busca_es'])}"
+        f"Tipo identificado: {consulta['tipo_produto_es']} · "
+        f"Preço máximo: € {consulta['preco_maximo_eur']:.2f}"
     )
-    if consulta["preco_maximo"] is not None:
-        st.caption(f"Preço máximo: € {consulta['preco_maximo']:.2f}")
 
     produtos = resultado["produtos"]
-    st.subheader(f"Resultados ({len(produtos)})")
+    st.subheader(f"Opções de produtos ({len(produtos)})")
     if not produtos:
-        st.info("Nenhum produto encontrado no catálogo para essa consulta.")
-    for produto in produtos:
-        mostrar_produto(produto)
+        st.info("Nenhum produto encontrado dentro do preço máximo para esse tipo de produto.")
+    for posicao, produto in enumerate(produtos, start=1):
+        mostrar_produto(produto, posicao)
 
 
-def mostrar_produto(produto: dict) -> None:
-    """Exibe um produto com foto, descrição original e preço inicial."""
+def mostrar_produto(produto: dict, posicao: int) -> None:
+    """Exibe uma das opções com foto, descrição e preço do catálogo."""
     imagem_coluna, detalhes_coluna = st.columns([1, 4])
     with imagem_coluna:
-        st.image(produto["imagem_url"], width=160)
+        if produto["imagem_url"]:
+            st.image(produto["imagem_url"], width=180)
+        else:
+            st.caption("Foto indisponível")
     with detalhes_coluna:
-        st.markdown(f"**{produto['nome']}** · {produto['referencia']}")
+        st.subheader(f"{posicao}. {produto['nome']}")
+        st.caption(f"Referência: {produto['referencia']}")
         st.write(produto["descricao"] or "")
         st.caption(
-            f"Desde € {produto['preco_inicial']:.2f} · "
-            f"{', '.join(produto['categorias'])}"
+            f"Preço a partir de € {produto['preco_inicial']:.2f} · "
+            f"Similaridade: {produto['similaridade']:.3f}"
         )
     st.divider()

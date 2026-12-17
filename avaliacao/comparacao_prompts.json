@@ -1,0 +1,80 @@
+{
+  "modelo": "qwen/qwen3.8-27b",
+  "lado_maximo_px": 1024,
+  "max_tokens": 384,
+  "sistema_v1": "Escreva em português apenas sobre o produto principal. Comece pelo tipo de\nproduto e descreva seus atributos. Ignore o fundo e o enquadramento.\nExamine todas as partes visíveis de cima a baixo. Registre o tipo, o formato,\nas cores, os padrões, as texturas, o material aparente e o acabamento. Descreva\na posição de cada detalhe que conseguir observar, como alças, tiras, bolsos,\nfechos, encaixes, inscrições legíveis ou acessórios. Inclua outras características\nvisíveis do produto. Para materiais ou detalhes incertos, descreva apenas a\naparência. Use frases completas e relate somente o que a foto permite observar.",
+  "prompt_v1_arquivo": "prompts/descrever_foto.md",
+  "prompt_v1_sha256": "213f6e82b228f6dc954885691a6fcac6bfef36a3e4bfeb362cd74d8ed82e9614",
+  "sistema_v2_experimental": "Descreva em português somente o produto principal. Identifique o tipo, a forma, as cores, o material aparente e as partes visíveis. Cite inscrições quando legíveis. Use até quatro frases completas e preserve a incerteza de detalhes que a foto não permite confirmar.",
+  "mensagem_usuario_comum": "Descreva o produto da foto e registre os detalhes visíveis.",
+  "medicao": "Três fotos, mesma resolução e modelo. Alterei apenas a instrução de sistema da primeira chamada. Tempo inclui a chamada Groq.",
+  "medicoes": [
+    {
+      "foto": "Bolsa1.jpg",
+      "versao": "v1",
+      "tempo_s": 1.896,
+      "tokens": {
+        "input_tokens": 1979,
+        "output_tokens": 206,
+        "total_tokens": 2185
+      },
+      "resposta": "O produto é uma bolsa tipo tote bag, de formato retangular e cor preta sólida. O material aparenta ser um tecido resistente, com textura lisa e acabamento fosco, sem brilho. A bolsa possui duas alças longas, também pretas, que se estendem para cima a partir da borda superior, permitindo o uso no ombro ou na mão. As alças são fixadas diretamente ao corpo da bolsa, sem reforços visíveis adicionais. Na lateral esquerda, próximo à base, há uma pequena etiqueta retangular costurada, de cor escura com detalhes em tom avermelhado ou laranja, embora o texto nela impresso não seja legível. A borda superior da bolsa é reforçada com uma barra horizontal, e as laterais e a base apresentam costuras retas e bem definidas. Não há bolsos externos, fechos, zíperes ou outros acessórios visíveis. A superfície frontal é lisa e sem estampas, logotipos ou inscrições."
+    },
+    {
+      "foto": "Bolsa1.jpg",
+      "versao": "v2",
+      "tempo_s": 0.568,
+      "tokens": {
+        "input_tokens": 1884,
+        "output_tokens": 77,
+        "total_tokens": 1961
+      },
+      "resposta": "O produto principal é uma bolsa tipo tote bag de formato retangular, inteiramente preta e com aparência de tecido. Ela possui duas alças longas e finas do mesmo material, além de uma pequena etiqueta lateral com uma inscrição que não é totalmente legível na imagem. Não é possível confirmar com certeza a composição exata do tecido ou a presença de compartimentos internos."
+    },
+    {
+      "foto": "Mochila1.jpg",
+      "versao": "v2",
+      "tempo_s": 20.188,
+      "tokens": {
+        "input_tokens": 1884,
+        "output_tokens": 96,
+        "total_tokens": 1980
+      },
+      "resposta": "O produto principal é uma mochila de formato retangular com cantos arredondados, exibindo um design bicolor em azul-marinho e vermelho. O material aparente é um tecido sintético resistente, possivelmente nylon ou poliéster, com alças de ombro acolchoadas em preto e uma alça superior de mão. A imagem mostra um bolso frontal com zíper preto, mas não é possível confirmar a presença de outros compartimentos ou inscrições legíveis."
+    },
+    {
+      "foto": "Mochila1.jpg",
+      "versao": "v1",
+      "tempo_s": 22.084,
+      "tokens": {
+        "input_tokens": 1979,
+        "output_tokens": 336,
+        "total_tokens": 2315
+      },
+      "resposta": "O produto é uma mochila de formato retangular com cantos arredondados, confeccionada em tecido sintético com textura de trama visível e acabamento fosco. A cor predominante é o azul-marinho, que cobre a maior parte do corpo, enquanto faixas horizontais de cor vermelha vibrante se localizam na parte superior e na base da mochila.\n\nNa parte superior, há uma alça de mão em fita de tecido azul-marinho, costurada firmemente ao corpo da mochila. Na lateral direita, é visível uma alça de ombro acolchoada, de cor preta, com uma borda de acabamento em tecido azul-marinho.\n\nNa face frontal, há um bolso vertical com fecho de zíper preto. O zíper possui um puxador de metal prateado e uma tira de tecido preto para facilitar a abertura. A costura que delimita o bolso é reta e segue a linha vertical do zíper.\n\nAs imagens de close-up confirmam a textura do tecido, mostrando uma trama fina e uniforme. A costura entre as faixas vermelhas e azuis é limpa e precisa. O puxador do zíper é metálico e tem um pequeno anel para a tira de tecido. A alça de mão, vista de perto, é feita de fita de tecido resistente, com costuras reforçadas nas extremidades onde se conecta à mochila. A alça de ombro, também vista em detalhe, apresenta um enchimento preto que lhe dá volume e conforto, envolto por uma capa de tecido azul-marinho."
+    },
+    {
+      "foto": "Mala1.jpg",
+      "versao": "v1",
+      "tempo_s": 21.771,
+      "tokens": {
+        "input_tokens": 1979,
+        "output_tokens": 338,
+        "total_tokens": 2317
+      },
+      "resposta": "O produto é uma mala de viagem tipo trolley, de formato vertical e arredondado, predominantemente preta. O corpo principal é feito de um tecido resistente com textura visível, possivelmente nylon ou poliéster, enquanto as laterais e a base apresentam painéis de um material mais liso e rígido, que parece ser plástico ou um tecido reforçado, conferindo estrutura à peça.\n\nNa parte superior, há uma alça de mão preta, fixada ao corpo da mala. Acima dela, destaca-se a alça telescópica, que está estendida. Esta alça é composta por dois tubos metálicos pretos e um punho ergonômico de plástico preto na extremidade superior.\n\nNa face frontal da mala, observa-se um bolso externo com fecho de zíper. O zíper possui dois puxadores pretos, que parecem ser de plástico ou metal. Abaixo deste bolso, a estrutura da mala se afunila levemente até a base.\n\nNa lateral da mala, são visíveis duas alças de transporte verticais, feitas de uma fita de tecido resistente, com costuras reforçadas. Estas alças estão presas ao corpo da mala por meio de aberturas no tecido.\n\nNa base da mala, é possível ver pequenos pés ou rodízios de plástico preto, que servem para apoiar a mala quando ela está deitada. A imagem também mostra detalhes de costura e reforço nas junções entre os diferentes materiais e painéis, indicando uma construção robusta. Não há inscrições ou logotipos legíveis visíveis nas partes mostradas."
+    },
+    {
+      "foto": "Mala1.jpg",
+      "versao": "v2",
+      "tempo_s": 19.473,
+      "tokens": {
+        "input_tokens": 1884,
+        "output_tokens": 82,
+        "total_tokens": 1966
+      },
+      "resposta": "O produto é uma mala de viagem com rodas e alça retrátil, de formato retangular e cor preta. O material aparente é um tecido sintético resistente, com detalhes em painéis de acabamento liso. A imagem mostra a alça telescópica estendida, alças de mão e bolsos frontais, mas não é possível confirmar a presença de rodas ou inscrições legíveis."
+    }
+  ],
+  "analise_manual": "A v2 usou 77 a 96 tokens de saída e a v1 usou 206 a 338. A v1 descreveu a barra superior da bolsa e a orientação vertical do zíper da mochila, detalhes omitidos pela v2. Também citou imagens de close-up da mochila, embora tenha recebido uma única foto. Mantive a v1 no protótipo pelo nível de detalhe. O ensaio mediu a descrição da foto e não o acerto na recuperação de produtos."
+}

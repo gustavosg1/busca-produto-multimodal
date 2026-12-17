@@ -17,16 +17,16 @@ from src.fluxo import executar_busca  # noqa: E402
 def main() -> None:
     st.set_page_config(page_title="Busca multimodal de produtos", layout="wide")
     st.title("Busca multimodal de produtos")
-    st.write("Envie uma foto e descreva o produto que procura.")
+    st.write("Envie uma foto, descreva o produto e informe o preço máximo.")
 
     entradas = receber_entradas()
     if entradas is None:
         return
 
-    texto, foto = entradas
+    texto, foto, preco_maximo = entradas
     try:
-        with st.spinner("Analisando a foto e buscando produtos..."):
-            resultado = executar_busca(texto, foto)
+        with st.spinner("Analisando a foto e buscando cinco produtos..."):
+            resultado = executar_busca(texto, foto, preco_maximo)
     except (ValueError, FileNotFoundError, RuntimeError) as erro:
         st.error(str(erro))
     except Exception:

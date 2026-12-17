@@ -13,7 +13,6 @@ __pycache__/
 .gradio/
 
 # Dados privados e artefatos gerados
-logs/
 dados/privados/
 dados/indice/
 dados/saidas/
