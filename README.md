@@ -64,6 +64,8 @@ O [`notebook/busca_multimodal.ipynb`](notebook/busca_multimodal.ipynb) reúne os
 
 Para repetir a avaliação com a chave e o ambiente configurados, rode `.\.venv\Scripts\python.exe -m avaliacao.executar`. Cada busca completa faz duas chamadas ao Qwen.
 
+A aplicação limita cada resposta do Qwen a 480 tokens para compatibilidade com a cota de saída observada na Groq. Os dez testes documentados usaram os mesmos prompts e limite de 1.024 tokens por resposta.
+
 ## Prompts do Qwen
 
 O prompt [`descrever_foto.md`](prompts/descrever_foto.md) orienta a descrição visual. O [`descricao_busca_pt.md`](prompts/descricao_busca_pt.md) recebe essa descrição e o pedido para preparar a consulta. O código carrega os prompts do Qwen por meio de `src/prompts.py`. O MiniLM recebe diretamente os textos do catálogo e a consulta de busca em `src/busca_semantica.py`.

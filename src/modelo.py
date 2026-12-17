@@ -74,7 +74,7 @@ def carregar_modelo() -> ChatGroq:
     return ChatGroq(
         model=MODELO_PADRAO,
         temperature=0,
-        max_tokens=1024,
+        max_tokens=480,
         timeout=60,
         max_retries=2,
     )

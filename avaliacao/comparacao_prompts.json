@@ -76,5 +76,5 @@
       "resposta": "O produto é uma mala de viagem com rodas e alça retrátil, de formato retangular e cor preta. O material aparente é um tecido sintético resistente, com detalhes em painéis de acabamento liso. A imagem mostra a alça telescópica estendida, alças de mão e bolsos frontais, mas não é possível confirmar a presença de rodas ou inscrições legíveis."
     }
   ],
-  "analise_manual": "A v2 usou 77 a 96 tokens de saída e a v1 usou 206 a 338. A v1 descreveu a barra superior da bolsa e a orientação vertical do zíper da mochila, detalhes omitidos pela v2. Também citou imagens de close-up da mochila, embora tenha recebido uma única foto. Mantive a v1 no protótipo pelo nível de detalhe. O ensaio mediu a descrição da foto e não o acerto na recuperação de produtos."
+  "analise_manual": "A v2 usou 77 a 96 tokens de saída e a v1 usou 206 a 338. A v1 descreveu a barra superior da bolsa e a orientação vertical do zíper da mochila, detalhes omitidos pela v2. Também citou imagens de close-up da mochila, embora tenha recebido uma única foto. Mantive a v1 no protótipo pelo nível de detalhe. O ensaio avaliou a primeira etapa de visão."
 }

@@ -5,6 +5,7 @@ Cada caso usa uma foto, um pedido em português e um preço máximo em euros.
 A primeira chamada ao Qwen usa [descrever_foto.md](../prompts/descrever_foto.md). A segunda combina a descrição com o pedido usando [descricao_busca_pt.md](../prompts/descricao_busca_pt.md).
 
 Os tokens de entrada, de saída e totais somam as duas respostas da API Groq.
+As medições desta rodada foram feitas com limite de 1.024 tokens por resposta do Qwen.
 O tempo cobre o preparo da imagem, as duas chamadas ao Qwen, o embedding e a busca no catálogo.
 O carregamento inicial do modelo e do índice levou 4,58 s e foi medido à parte.
 A exibição da interface e o carregamento das fotos do catálogo ficam fora desse tempo.
